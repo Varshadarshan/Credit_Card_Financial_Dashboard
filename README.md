@@ -35,6 +35,3 @@ An **interactive Power BI dashboard** was created to visualize key metrics and h
 - Improved ability to create **interactive dashboards** and derive **business insights**  
 - Gained understanding of **customer segmentation and financial analytics**
 
----
-
-⭐ *If you like this project, don’t forget to star this repository!*
