@@ -4,7 +4,7 @@
 This project focuses on analyzing **credit card transaction and customer data** to understand spending patterns, revenue trends, and customer segmentation.  
 An **interactive Power BI dashboard** was created to visualize key metrics and help identify top-performing customer segments and card types.
 
----
+--- 
 
 ## 🧰 Tools & Technologies
 - **Power BI** – Data visualization and dashboard design  
