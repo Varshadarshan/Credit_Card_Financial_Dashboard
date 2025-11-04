@@ -24,7 +24,7 @@ An **interactive Power BI dashboard** was created to visualize key metrics and h
 
 ## 💡 Key Insights
 - Top 5 states contributed **over 60% of total revenue**  
-- **Platinum and Gold** cardholders generated the highest spending  
+- **Platinum and Gold** cardholders generated the highest spending   
 - Consistent **monthly transaction growth**, peaking during festive months  
 - Customers aged **30–45 years** were the most active spenders
 
